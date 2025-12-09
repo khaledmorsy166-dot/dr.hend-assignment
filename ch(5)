@@ -1,0 +1,35 @@
+class rectangle : 
+    def __init__(self , width , height ):
+        self.w = width 
+        self.h = height
+    
+    def area(self) : 
+        return self.w * self.h
+    def perimeter(self) :
+        return (self.w + self.h) * 2 
+    
+r1 = rectangle(12,4)
+r2 = rectangle(5,6)
+print(r1.area())
+print(r2.perimeter())
+
+print("#" * 40)
+
+class employee  :
+    def __init__(self,name, employee_id, salary):
+         self.id = employee_id 
+         self.n = name
+         self.s  = salary
+    
+    def show_emp_info(self) :
+        print(f"Hello Mr {self.n} your id is {self.id} and your initial salary is {self.s}")
+    @classmethod 
+    def from_string(cls, employee_string) : 
+        name, employee_id, salary = employee_string.split(",")
+        return cls(name, employee_id, int(salary))
+
+emp_string ="John Doe,E123,50000"
+emp =employee.from_string(emp_string)
+print(emp.n)
+print(emp.id) 
+print(emp.s)

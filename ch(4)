@@ -1,0 +1,11 @@
+import re 
+text = "I love #Python and #AI"
+hachtags  =re.findall("#\w+" , text)
+print(hachtags)
+#+++++++++++++++++++++++++++++++++++++++++
+print("#" * 50 ) 
+from collections import Counter 
+text2 = "Hello, world! Hello Python. Python is fun, fun fun."
+words = re.findall(r"\b\w+\b" , text2)
+words_count = Counter(words)
+print(words_count)
